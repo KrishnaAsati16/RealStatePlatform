@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /list-property
+Disallow: /reset-password/
+
+Sitemap: https://YOUR-VERCEL-DOMAIN.vercel.app/sitemap.xml

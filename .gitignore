@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+tsconfig.tsbuildinfo
+
+# local uploads
+backend/uploads/
+
+# logs and system files
+*.log
+.DS_Store
