@@ -165,7 +165,3 @@ Also allow Render in MongoDB Atlas under Network Access.
 
 ---
 
-## Author
-
-**Krishna Asati**
-GitHub: [@KrishnaAsati16](https://github.com/KrishnaAsati16)
